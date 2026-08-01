@@ -1,0 +1,14 @@
+// Welcome message
+
+console.log("Welcome to Abhash Portfolio");
+
+
+// Resume Button
+
+let button = document.querySelector("button");
+
+button.addEventListener("click", function(){
+
+    alert("Resume download section coming soon!");
+
+});
